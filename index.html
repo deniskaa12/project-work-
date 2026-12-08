@@ -1,1 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Моє портфоліо</title>
+    <meta charset="UTF-8">
 
+    <style>
+body {
+    background-color: #0b1420;
+    color: white;
+    font-family: Arial;
+    margin: 15px;
+}
+
+.main {
+    background-color: #142436;
+    border: 2px solid #286078;
+    padding: 20px;
+    min-height: 850px;
+}
+
+h1 {
+    font-size: 35px;
+    color: #65d6d0;
+}
+
+hr {
+    border: 1px solid #347e91;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin: 30px 0;
+}
+
+.menu div {
+    border: 2px solid #347e91;
+    padding: 15px;
+    flex: 1;
+    text-align: center;
+    font-size: 18px;
+    background-color: #1c3549;
+}
+
+.content {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.photo {
+    width: 230px;
+    height: 270px;
+    flex-shrink: 0;
+    border: 2px solid #347e91;
+    background-color: #1c3549;
+    overflow: hidden;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info {
+    flex: 1;
+    min-width: 0;
+}
+
+.quote {
+    background-color: #1c3549;
+    border: 2px solid #347e91;
+    padding: 20px;
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.about {
+    background-color: #1c3549;
+    border: 2px solid #347e91;
+    padding: 25px;
+    font-size: 19px;
+    overflow-wrap: break-word;
+}
+
+h2 {
+    color: #65d6d0;
+}
+
+.bottom {
+    margin-top: 100px;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        margin: 8px;
+    }
+
+    .main {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .menu div {
+        font-size: 13px;
+        padding: 10px 3px;
+    }
+
+    .content {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .photo {
+        width: 200px;
+        height: 250px;
+    }
+
+    .info {
+        width: 100%;
+    }
+
+    .quote {
+        font-size: 17px;
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+
+    .about {
+        font-size: 16px;
+        padding: 15px;
+    }
+
+    .bottom {
+        margin-top: 70px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+    <div class="main">
+
+        <h1>Portfolio</h1>
+        <hr>
+
+        <div class="menu">
+            <div>Головна</div>
+            <div>Про мене</div>
+            <div>Контакти</div>
+        </div>
+
+        <div class="content">
+
+            <div class="photo">
+    <img src="20261124_100940.jpg" alt="Моє фото">
+            </div>
+
+            <div class="info">
+
+                <div class="quote">
+                    "Життєве кредо"
+                </div>
+
+                <div class="about">
+                    <h2>ПІ: Башкір Денис</h2>
+
+                    <p>* Дата народження: 15.07.2010</p>
+
+                    <p>* Клас: 2 природничий</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="bottom">
+            <hr>
+        </div>
+
+    </div>
+
+</body>
+  </html>
